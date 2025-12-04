@@ -18,10 +18,9 @@ class ChatListScreenActivity : AppCompatActivity() {
             getString(R.string.The_Magicans)
         )
 
-        // Адаптер с кастомным layout'ом
         val adapter = ArrayAdapter(
             this,
-            R.layout.item_chat, // наш кастомный layout
+            R.layout.item_chat,
             chatItems
         )
 
